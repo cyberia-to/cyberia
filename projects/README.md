@@ -74,5 +74,6 @@ the apparatus collects projects from the bottom: `apparatus/scripts/projects_col
 | [[apparatus/projects/calendar\|the calendar]] | apparatus | — | — | the owner, 2026-11-21: "a separate screen of the organisation's calendar — where events land in the future, and where everyone sees his priorities for now. | — | accepted |
 | [[cyberia-my/projects/listings\|the land market]] | my | — | — | the owner, 2026-11-20: an admin interface and a funnel for the owners who want to place their plots on the map for sale or lease. | — | proposed |
 | [[apparatus/projects/engine\|the process engine]] | apparatus | — | — | the owner, 2026-11-21: "processes can be expressed as schemes, looped ones too. | — | proposed |
+| [[cybergraph/projects/studio\|studio]] | cybergraph | — | — | the place where a neuron makes cyberlinks: composes them, sees what they move, signs the signal. | — | proposed |
 
 research packs — a project whose output is a page of knowledge — sit in the same table and the same folder since 2026-10-23 (they were `research/`). moved to [[products]] on 2026-11-16 because they are kept alive, not delivered: cyber valley, the land console (my cyberia), cve, cyberstates, the meme state, etherland, cyberia capital, rockets. the source of everything is [github.com/cyberia-to](https://github.com/cyberia-to).
