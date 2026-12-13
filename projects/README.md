@@ -22,6 +22,7 @@ the apparatus collects projects from the bottom: `apparatus/scripts/projects_col
 | [[cyberia/projects/pussy\|launch spacepussy]] | $PUSSY | — | — | the public pussy chain live with proofs, revertible, on the explorer | by readiness (red date 2026-11-05 passed) | doing |
 | [[cyberia/projects/century-index\|launch century index]] | cx | button | — | the index published every day at cx.cyberia.my, and the first lease priced in CX signed | — | doing |
 | [[cyberia/projects/button\|button]] | my cyberia | — | midao registration | a plot on cyberia.my sold with the button: paid by bank or by crypto, its documents signed and registered, the right recorded | — | accepted |
+| [[kadek/projects/first-release\|ship the first kadek release]] | cyb | launch spacepussy | — | kadek v0.1.0: the first tagged release, carrying the foundation the closure order names phases 1 and 2 — clocks, configuration, admission, provenance, presentat | — | accepted |
 | [[soft3/projects/state-economics\|design state economics]] | soft3 | launch spacepussy | — | two products, three channels, four rules, one curve. | — | proposed |
 | [[soft3/projects/complete-rewards\|complete rewards]] | soft3 | launch spacepussy | — | On the public pussy chain a stake on a link earns and loses by the whole law of rewards, and the loop closes: what an epoch learns changes what the next epoch weighs. | — | proposed |
 | [[soft3/projects/hybrid-economy-at-genesis\|the hybrid economy]] | soft3 | complete rewards | — | Pussy's chain mints by the law of adaptive hybrid consensus economics: the budget of an epoch is a security floor derived from what an attack costs plus the fee | — | proposed |
@@ -37,7 +38,6 @@ the apparatus collects projects from the bottom: `apparatus/scripts/projects_col
 | [[cyberia-blog/projects/chronicle\|write the chronicle]] | cyberia | — | — | The whole history of the project, from every source, read and told as one chronology: interesting, understandable and connected, with the price of BOOT running | — | accepted |
 | [[fathership]] | cyberia | — | — | — | — | doing |
 | [[apparatus/projects/command\|command from the apparatus]] | apparatus | fathership | — | The owner, or a person the owner names, writes a command in the apparatus and signs it with a web3 wallet. | — | doing |
-| [[kadek/projects/first-release\|ship the first kadek release]] | cyb | — | — | kadek v0.1.0: the first tagged release, carrying the foundation the closure order names phases 1 and 2 — clocks, configuration, admission, provenance, presentat | — | accepted |
 | [[cyberia/projects/oxytocin\|sell oxytocin]] | cyberia | — | — | the one-threshold space in Sayan, Ubud, sold — everything for the sale is there, it has to sell | — | doing |
 | [[cyberculture\|fill the civics of cyberia]] | cyberia | — | — | the six slots of cyberculture filled at cyberia: cosmology, calendar, ritual, canon (the library of concepts), etiquette, aesthetics | — | proposed |
 | [[bostrom\|launch bostrom]] | $BOOT | — | launch spacepussy | bostrom reborn as a public soft3 chain from its burial snapshot — after spacepussy launches and is debugged | after launch spacepussy | open |
