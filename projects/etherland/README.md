@@ -26,7 +26,7 @@ full welcome page: [[cyb.land]]
 
 [location](https://maps.app.goo.gl/6rYxA3Btvb8e36qx7)
 
-the site cyb.land is built from this folder by `site/build.py` (stdlib python) into `~/.cache/cyber/etherland/build` and rsynced to cyberproxy `/var/www/html/cyb.land/`; `site/` holds the landing, the page template and the stylesheet.
+the site cyb.land is built from this folder by `site/build.py` (stdlib python) into `~/.cache/cyber/etherland/build` and rsynced to front-primary `/var/www/html/cyb.land/`; `site/` holds the landing, the page template and the stylesheet.
 
 ## sub-tasks
 
