@@ -6,7 +6,7 @@ lists, tables, links, wiki links, bold, italic, code. every page keeps its path:
 visit.md → /visit/, visit/daypass.md → /visit/daypass/, "launch event.md" → /launch-event/.
 
     python3 site/build.py [--src ../etherland] [--out ~/.cache/cyber/etherland/build]
-    rsync -az --delete ~/.cache/cyber/etherland/build/ cyberproxy:/var/www/html/cyb.land/
+    rsync -az --delete --rsync-path 'sudo -u cyber rsync' ~/.cache/cyber/etherland/build/ front-primary:/var/www/html/cyb.land/
 """
 import argparse, html, os, re, shutil, sys
 from pathlib import Path
