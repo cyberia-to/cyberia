@@ -40,7 +40,7 @@ the apparatus collects projects from the bottom: `apparatus/scripts/projects_col
 | [[apparatus/projects/command\|command from the apparatus]] | apparatus | fathership | — | The owner, or a person the owner names, writes a command in the apparatus and signs it with a web3 wallet. | — | doing |
 | [[apparatus/projects/soft3\|soft3 apparatus]] | apparatus | fathership | — | The apparatus runs on soft3: every act is a signal of a neuron, every registry is particles and cyberlinks in a cell, every rule is a program of the neuron runt | — | proposed |
 | [[apparatus/projects/soft3-apparatus\|soft3 apparatus]] | apparatus | fathership | — | The apparatus runs on soft3: the fleet is one network, cyberia-alpha, with one chain that every neuron of the fleet signs into; every act is a signal on that ch | — | accepted |
-| [[cyberia/projects/oxytocin\|sell oxytocin]] | cyberia | — | — | the one-threshold space in Sayan, Ubud, sold — everything for the sale is there, it has to sell | — | doing |
+| [[cyberia/projects/oxytocin\|sell oxytocin]] | oxytocin | — | — | the one-threshold space in Sayan, Ubud, sold — everything for the sale is there, it has to sell | — | doing |
 | [[cyberculture\|fill the civics of cyberia]] | cyberia | — | — | the six slots of cyberculture filled at cyberia: cosmology, calendar, ritual, canon (the library of concepts), etiquette, aesthetics | — | proposed |
 | [[bostrom\|launch bostrom]] | $BOOT | — | launch spacepussy | bostrom reborn as a public soft3 chain from its burial snapshot — after spacepussy launches and is debugged | after launch spacepussy | open |
 | [[cyberia/projects/events\|host events]] | cyberia | — | — | — | — | paused |
