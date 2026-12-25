@@ -1,7 +1,7 @@
 ---
 tags: oxytocin, task
 kind: task
-status: open
+status: done
 owner: master
 lane: wide
 date: 2026-12-25
@@ -15,3 +15,5 @@ The generated pages are not the product. Oxytocin is a row of `products/README.m
 The name oxytocin.my goes back to the host it had before those pages. Nothing on the row names a company.
 
 Done when https://apparatus.cyberia.my/products/oxytocin shows the row, and https://oxytocin.my answers from 185.158.133.1.
+
+Checked 2026-12-25: the hosted cockpit data has the row, cap $1M, under cyberia, with the project sell oxytocin. The name answers from 185.158.133.1.
