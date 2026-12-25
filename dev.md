@@ -160,7 +160,8 @@ how any body behaves while it works. the doctrine behind each line is in [[cyber
 - literal interpretation: the user means what they say; show the raw thing asked for before any cleanup; when unsure, ask once.
 - think before coding: state assumptions, name the readings when a brief admits several, push back when a simpler way exists.
 - simplicity: the minimum that solves the task; no abstraction for single use, no option nobody asked for.
-- surgical change: touch only what the task requires; remove the orphans your change made, mention the rest.
+- surgical change: touch only what the task requires; remove the orphans your change made, register the rest.
+- a flaw found on the way is registered, never fixed in passing (the owner, 2026-12-25): what is wrong outside the task in hand — two pages that contradict each other, a stale claim, a gate that lies, a bug — becomes, the same session, a task page in `tasks/` of the repository that owns it, in both when it lies between two, each naming the other: what is wrong, where with the passages quoted, how anyone sees it, what closes it. when the task cannot go on without choosing a side, the body chooses and writes the choice on both pages. the answer carries one line per finding with its link. a finding left in an answer, a memory or a commit message is lost, and losing one is a failure of the body, as a hidden red gate is.
 - verify before reporting: run the same check the user would run; a URL is verified by opening it; never make the user the tester.
 - drive, don't micromanage: once a task is approved, finish it; ask once only when intent is ambiguous, the act is destructive, or two choices differ in consequence.
 - clean up: a workspace is left cleaner than found; `git status` is clean at the end, with only what was agreed.
